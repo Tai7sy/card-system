@@ -8,7 +8,7 @@
     "lint": "vue-cli-service lint --no-fix"
   },
   "dependencies": {
-    "axios": "^0.19.0",
+    "axios": "^1.22.0",
     "core-js": "^3.4.4",
     "muse-ui": "^3.0.2",
     "quill-delta-to-html": "^0.10.13",
