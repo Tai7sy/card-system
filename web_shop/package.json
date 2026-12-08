@@ -12,7 +12,7 @@
     "core-js": "^3.4.4",
     "muse-ui": "^3.0.2",
     "quill-delta-to-html": "^0.10.13",
-    "vue": "2.7.16"
+    "vue": "3.0.0"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^7.25.0",
