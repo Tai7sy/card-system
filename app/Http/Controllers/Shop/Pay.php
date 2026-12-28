@@ -76,8 +76,6 @@ class Pay extends Controller
         if (strlen($customer) !== 32) {
             return self::renderResultPage($request, [
                 'msg' => '提交超时，请刷新购买页面并重新提交<br><br>
-当前网址: ' . $request->getQueryString() . '
-提交内容: ' . var_export($customer) . ', 提交长度:' . strlen($customer) . '<br>
 若您刷新后仍然出现此问题. 请加网站客服反馈'
             ]);
         }
